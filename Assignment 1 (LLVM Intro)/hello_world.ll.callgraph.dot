@@ -1,0 +1,8 @@
+digraph "Call graph: hello_world.ll" {
+	label="Call graph: hello_world.ll";
+
+	Node0x5637fcd06fc0 [shape=record,label="{fib}"];
+	Node0x5637fcd06fc0 -> Node0x5637fcd06fc0;
+	Node0x5637fcd074b0 [shape=record,label="{main}"];
+	Node0x5637fcd074b0 -> Node0x5637fcd06fc0;
+}
